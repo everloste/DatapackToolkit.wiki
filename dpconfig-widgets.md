@@ -2,20 +2,20 @@ All text can be formatted in HTML. To know more about what's acceptable and not,
 
 ## Type: `title` or `heading`
 A title or heading... :O
-* `text`:  The heading text. **Required.**
+* `text` string: The heading text. **Required.**
 
 ⚠ Titles and headings have different sizes! Title is the largest one, heading is smaller.
 
 ## Type: `text`
 Shows text. Wow! Any links in the text can be clicked.
-* `text`: Text to show. Can be formatted. **Required.**
+* `text` string: Text to show. Can be formatted. **Required.**
 
 ## Type: `image`
 Renders a cool picture.
-* `file`: Local path (in the archive) to the image. **Required.**
+* `file` string: Local path (in the archive) to the image. **Required.**
   * for example `assets/my_pack_logo.png` or `pack.png`
-* `width`: Scale the image to this width, in pixels.
-* `height`: Scale the image to this height, in pixels.
+* `width` int: Scale the image to this width, in pixels.
+* `height` int: Scale the image to this height, in pixels.
 
 ## Type: `number` or `value`
 The quintessential config option. Allows the user to modify a number. In the interface this is done using a [spinbox](https://doc.qt.io/qt-6/qspinbox.html).
