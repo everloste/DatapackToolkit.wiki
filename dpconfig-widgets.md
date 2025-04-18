@@ -1,6 +1,4 @@
-i'm writing this down so i know what i'm doing
-
-
+All text can be formatted in HTML. To know more about what's acceptable and not, see [Qt's documentation page.](https://doc.qt.io/qt-6/richtext-html-subset.html)
 
 ## Type: `text`
 Shows text.
