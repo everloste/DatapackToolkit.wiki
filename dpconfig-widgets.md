@@ -2,23 +2,23 @@ i'm writing this down so i know what i'm doing
 
 
 
-### Type: `text`
+## Type: `text`
 Shows text.
 * `text`: Text to show. May be formatted in HTML. **Required.**
 
-### Type: `title` or `heading`
+## Type: `title` or `heading`
 Essentially the same as type `text`, but a different size.
 * `text`:  Text to show. May be formatted in HTML. **Required.**
 
 ⚠ Titles and headings have different sizes! Title is the largest one, heading is smaller.
 
-### Type: `image`
+## Type: `image`
 Renders a picture.
 * `file`: Local path (in the archive) to the image. **Required.**
 * `width`: Scale the image to this width, in pixels.
 * `height`: Scale the image to this height, in pixels.
 
-### type: `number` or `value`
+## type: `number` or `value`
 wip
 * `text` string: The option description. **Required.**
 * `method` string: The method to insert the input into. **Required.**
@@ -28,7 +28,6 @@ wip
   * `range` list: The range of acceptable values. A list of two options, the minimum and maximum, in that order. Both are inclusive.
   * `step` n: The amount to add/subtract when the up/down arrow is pressed. Does not affect what the user can type in manually.
   * `suffix` string: The suffix to add at the end of the number. Purely visual. Percentages use %, but this can be overwritten.
-
 
 Example:
 ```
