@@ -45,3 +45,16 @@ Example:
         "method": "continent_scale"
     },
 ```
+## type: `slider`
+A slider.
+* `text` string: The option description. **Required.**
+* `method` string: The method to insert the input into. **Required.**
+* `value` object: Describes the value to accept as input. **Required.**
+  * `type` string: Either `int`, `percent`. `percent` converts into a float on export. **Required.**
+  * `default` int: The default value.
+  * `range` list: The range of acceptable values. A list of two options, the minimum and maximum, in that order. Both are inclusive.
+
+## type: `switch`
+A button that you can enable or disable. Work in progress, shouldn't be used now. If you do, know that the output will be an integer - either 1 (enabled) or 0 (disabled).
+* `text` string: The option description. **Required.**
+* `method` string: The method to insert the input into. **Required.**
