@@ -13,7 +13,7 @@ Shows text. Wow! Any links in the text can be clicked.
 ## Type: `image`
 Renders a cool picture.
 * `file`: Local path (in the archive) to the image. **Required.**
-  * example: `assets/my_pack_logo.png` or `pack.png`
+  * for example `assets/my_pack_logo.png` or `pack.png`
 * `width`: Scale the image to this width, in pixels.
 * `height`: Scale the image to this height, in pixels.
 
