@@ -20,6 +20,15 @@ Renders a picture.
 
 ### type: `number` or `value`
 wip
+* `text` string: The option description. **Required.**
+* `method` string: The method to insert the input into. **Required.**
+* `value` object: Describes the value to accept as input. **Required.**
+  * `type` string: Either `int`, `percent` or `float`. `percent` converts into float on export, but renders differently. **Required.**
+  * `default` n: The default value.
+  * `range` list: The range of acceptable values. A list of two options, the minimum and maximum, in that order. Both are inclusive.
+  * `step` n: The amount to add/subtract when the up/down arrow is pressed. Does not affect what the user can type in manually.
+  * `suffix` string: The suffix to add at the end of the number. Purely visual. Percentages use %, but this can be overwritten.
+
 
 Example:
 ```
