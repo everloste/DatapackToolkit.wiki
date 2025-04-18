@@ -1,18 +1,19 @@
 All text can be formatted in HTML. To know more about what's acceptable and not, see [Qt's documentation page.](https://doc.qt.io/qt-6/richtext-html-subset.html)
 
-## Type: `text`
-Shows text.
-* `text`: Text to show. May be formatted in HTML. **Required.**
-
 ## Type: `title` or `heading`
-Essentially the same as type `text`, but a different size.
-* `text`:  Text to show. May be formatted in HTML. **Required.**
+A title or heading... :O
+* `text`:  The heading text. **Required.**
 
 ⚠ Titles and headings have different sizes! Title is the largest one, heading is smaller.
 
+## Type: `text`
+Shows text. Wow! Any links in the text can be clicked.
+* `text`: Text to show. Can be formatted. **Required.**
+
 ## Type: `image`
-Renders a picture.
+Renders a cool picture.
 * `file`: Local path (in the archive) to the image. **Required.**
+  * example: `assets/my_pack_logo.png` or `pack.png`
 * `width`: Scale the image to this width, in pixels.
 * `height`: Scale the image to this height, in pixels.
 
