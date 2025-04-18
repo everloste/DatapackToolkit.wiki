@@ -16,8 +16,8 @@ Renders a picture.
 * `width`: Scale the image to this width, in pixels.
 * `height`: Scale the image to this height, in pixels.
 
-## type: `number` or `value`
-wip
+## Type: `number` or `value`
+The quintessential config option. Allows the user to modify a number. In the interface this is done using a [spinbox](https://doc.qt.io/qt-6/qspinbox.html).
 * `text` string: The option description. **Required.**
 * `method` string: The method to insert the input into. **Required.**
 * `value` object: Describes the value to accept as input. **Required.**
@@ -45,8 +45,8 @@ Example:
         "method": "continent_scale"
     },
 ```
-## type: `slider`
-A slider.
+## Type: `slider`
+A slider that allows the user to select a number from a range.
 * `text` string: The option description. **Required.**
 * `method` string: The method to insert the input into. **Required.**
 * `value` object: Describes the value to accept as input. **Required.**
@@ -54,7 +54,7 @@ A slider.
   * `default` int: The default value.
   * `range` list: The range of acceptable values. A list of two options, the minimum and maximum, in that order. Both are inclusive.
 
-## type: `switch`
-A button that you can enable or disable. Work in progress, shouldn't be used now. If you do, know that the output will be an integer - either 1 (enabled) or 0 (disabled).
+## Type: `switch`
+A button that the user can enable or disable. Work in progress, shouldn't be used now. If you do, know that the output is an integer - either 1 (enabled) or 0 (disabled).
 * `text` string: The option description. **Required.**
 * `method` string: The method to insert the input into. **Required.**
