@@ -12,7 +12,7 @@ A transformer argument can either be an integer, a float, a function object, or 
 #### `if_else`
 Compares `argument` and `argument1` together.
 
-Uses the key `if` to decide how to compare. Value can be either `==` (full equality) or `>` (more than).
+Uses the key `operator` as the comparison operator. Value can be either `"=="` (full equality), `">"` (more than) or `">="`.
 
 If the result is true, outputs value in key `true`. If false, outputs value in key `false`.
 
@@ -37,7 +37,7 @@ This transformer looks at whether the user input is equal to 2 when rounded, the
 ```
 "transformer": {
     "function": "if_else",
-    "if": "==",
+    "operator": "==",
     "argument": {
         "function": "int",
         "argument": "input"
