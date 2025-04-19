@@ -90,3 +90,28 @@ The path to the key whose value we're trying to change in the JSON file, describ
 For the sky color in a biome file it would look like this: `effects/sky_color`
 
 If there's a list in the way, use an integer describing the index of the element. In a placed feature it might look like this: `placement/3/max_water_depth`
+
+## Full method examples
+Here is an example method:
+```
+"test_method": {
+    "transformer": {
+        "function": "if_else",
+        "operator": "==",
+        "argument": {
+            "function": "int",
+            "argument": "input"
+        },
+        "argument1": 2,
+        "true": "it is two!!!!!!!!!!!",
+        "false": "it is not two :("
+    },
+    "accessors": [
+        {
+            "method": "set",
+            "file_path": "data/my_datapack/test_file.json",
+            "value_path": "my_string"
+        }
+    ]
+}
+```
