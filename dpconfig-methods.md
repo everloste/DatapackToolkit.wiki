@@ -2,9 +2,9 @@ A dpconfig method describes what value to modify and where to find it.
 It takes input from a dpconfig widget, and then uses that to change a value somewhere in the datapack.
 
 ## Describing an accessor
-An accessor describes how to change a value in a particular file. A method may have multiple accessors if it needs to change multiple values in multiple files.
-An accessor is described by the following settings:
+An accessor describes how to change a value in a particular file. A method may have multiple accessors if it needs to change multiple different values in either one file or many.
 
+An accessor is described by the following settings:
 
 ### `type`
 The class of the final value to write to the JSON, i.e. the expected type of value.
