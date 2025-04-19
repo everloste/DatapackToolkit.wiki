@@ -47,7 +47,7 @@ Example:
     },
 ```
 ## Type: `slider`
-A slider that allows the user to select a number from a range.
+A slider that allows the user to select a number from a range. Outputs either an integer or a float, depending on the value type.
 * `text` string: The option description. **Required.**
 * `method` string: The method to insert the input into. **Required.**
 * `value` object: Describes the value to accept as input. **Required.**
@@ -56,6 +56,7 @@ A slider that allows the user to select a number from a range.
   * `range` list: The range of acceptable values. A list of two options, the minimum and maximum, in that order. Both are inclusive.
 
 ## Type: `switch`
-A button that the user can enable or disable. Work in progress, shouldn't be used now. If you do, know that the output is an integer - either 1 (enabled) or 0 (disabled).
+A button that the user can enable or disable. Only outputs `1` - if the user changed the state. If the state was unchanged, or changed back to default, there is no output from this widget.
+
 * `text` string: The option description. **Required.**
 * `method` string: The method to insert the input into. **Required.**
