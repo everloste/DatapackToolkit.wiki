@@ -18,6 +18,11 @@ Describes the way the value should be modified by the input.
 
 Can be `multiply`, `add`, `subtract` or `set`. Anything else will overwrite the value with the input.
 
+* `multiply` will multiply the original value by the input.
+* `add` will add the input to the original value.
+* `subtract` will subtract the input from the original value.
+* `set` will overwrite the value with the input.
+
 ### `file_path`
 Either a **single string** or a **list of strings** describing the file path(s).
 
