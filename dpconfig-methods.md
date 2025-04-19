@@ -4,13 +4,15 @@ It takes input from a dpconfig widget, and then uses that to change a value some
 A method is an object made up of a transformer and accessors.
 
 ## Describing a transformer
-A transformer transforms the input into a different value. If the users inputs, say, 1, i.e. "True", we can change that to, say, 76 - that's what the transformer does.
+A _transformer_ transforms the input into a different, final value. If the users inputs, say, 1, i.e. "True", we can change that to, say, 76 - that's what a transformer does.
 
-A transformer argument can either be an integer, a float, a function object, or a string.
+A transformer argument can either be an integer, a float, a string, or a function object.
 
-**In case of a string**, the argument is taken literally. An argument of `"my_mod:my_structure"` will be just that. However, when the string is `"input"`, the value will be the original user input, i.e. what you typed in the GUI.
+**In the case of a string**, the argument is taken literally. An argument of `"my_mod:my_structure"` will be just that. However, when the string is `"input"`, the value will be the original user input, i.e. what you put in the GUI.
 
 ### Functions
+Function objects need a `type` key describing the function name. Here's the list of supported functions and the arguments they require:
+
 #### `if_else`
 Compares `argument` and `argument1` together.
 
@@ -35,7 +37,7 @@ Returns the `argument` squared.
 Returns the square root of `argument`.
 
 ### Examples
-This transformer looks at whether the user input is equal to 2 when rounded, then outputs a string depending on the result.
+This transformer looks at whether the user input is equal to 2 when rounded, then outputs a string dependent on the result.
 ```
 "transformer": {
     "function": "if_else",
@@ -52,26 +54,28 @@ This transformer looks at whether the user input is equal to 2 when rounded, the
 
 
 ## Describing an accessor
-An accessor describes how to change a value in a particular file. A method may have multiple accessors if it needs to change multiple different values in either one file or many.
+An _accessor_ describes how to change a value in a **particular file** - it accesses the value. A method may have multiple accessors if it needs to change multiple different values in either one file or many.
 
 An accessor is described by the following settings:
 
 ### `method`
 Describes the way the value should be modified by the input.
 
-Can be `multiply`, `add`, `subtract` or `set`. Anything else will overwrite the value with the input.
+Can be one of the following things:
 
-* `multiply` will multiply the original value by the input.
-* `divide` will divide the original value by the input.
-* `add` will add the input to the original value.
-* `subtract` will subtract the input from the original value.
-* `set` will overwrite the value with the input.
-* `multiply_int` - multiply the original value by the input, then convert to an integer.
-* `divide_int` - do a full division, then convert to an integer.
-* `add_int` - add, then convert to an integer.
-* `subtract_int` - subtract, then convert to an integer.
-* `remove` - remove a value from a list.
-* `pop` - remove an index from a list.
+* `multiply` multiplies the original value by the input
+* `divide` divides the original value by the input
+* `add` adds the input to the original value
+* `subtract` subtracts the input from the original value
+* `set` overwrites the value with the input
+* `multiply_int` - multiplies the original value by the input, then converts to an integer
+* `divide_int` - does a full division, then converts to an integer
+* `add_int` - adds, then converts to an integer
+* `subtract_int` - subtracts, then converts to an integer
+* `remove` - removes a value from a list/array
+* `pop` - removes an index from a list/array
+
+Anything else will overwrite the value with the input.
 
 ### `file_path`
 Either a **single string** or a **list of strings** describing the file path(s).
@@ -90,14 +94,15 @@ If `./overlay/data/foo/bar/my_file.json` is used as a file path, only this one f
 `my_file` is not acceptable as a file path.
 
 ### `value_path`
-The path to the key whose value we're trying to change in the JSON file, described with keys. The forward slash (`/`) is used as the dividing character.
+The path to the key in the JSON file whose value we're trying to change. The forward slash (`/`) is used as the dividing character.
 
 For the sky color in a biome file it would look like this: `effects/sky_color`
 
-If there's a list in the way, use an integer describing the index of the element. In a placed feature it might look like this: `placement/3/max_water_depth`
+If there's a list/array in the way, use an integer describing the index of the element. In a placed feature file it might look like this: `placement/3/max_water_depth`.
 
 ## Full method examples
 Here is an example method:
+
 ```
 "test_method": {
     "transformer": {
