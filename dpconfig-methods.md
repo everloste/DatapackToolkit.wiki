@@ -6,13 +6,6 @@ An accessor describes how to change a value in a particular file. A method may h
 
 An accessor is described by the following settings:
 
-### `type`
-The class of the final value to write to the JSON, i.e. the expected type of value.
-
-Conversion will be attempted if input doesn't match. Runs after the `method` used to modify the value.
-
-Can be `int` or `float`.
-
 ### `method`
 Describes the way the value should be modified by the input.
 
