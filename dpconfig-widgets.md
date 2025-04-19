@@ -60,3 +60,4 @@ A button that the user can enable or disable. Only outputs `1` - if the user cha
 
 * `text` string: The option description. **Required.**
 * `method` string: The method to insert the input into. **Required.**
+* `default` - the default state, either Enabled or Disabled. Accepts `"enabled"` or `"disabled"`.
