@@ -75,6 +75,8 @@ Can be one of the following things:
 * `remove` - removes a value from a list/array
 * `pop` - removes an index from a list/array
 
+⚠ `0` is the index of the first member of a list/array, not `1`. You can also use `-1` for the last member.
+
 Anything else will overwrite the value with the input.
 
 ### `file_path`
@@ -99,6 +101,8 @@ The path to the key in the JSON file whose value we're trying to change. The for
 For the sky color in a biome file it would look like this: `effects/sky_color`
 
 If there's a list/array in the way, use an integer describing the index of the element. In a placed feature file it might look like this: `placement/3/max_water_depth`.
+
+⚠ `0` is the index of the first member of a list/array, not `1`. You can also use `-1` for the last member.
 
 ## Full method examples
 Here is an example method:
