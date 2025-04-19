@@ -1,6 +1,54 @@
 A dpconfig method describes what value to modify and where to find it.
 It takes input from a dpconfig widget, and then uses that to change a value somewhere in the datapack.
 
+## Describing a transformer
+A transformer transforms the input into a different value. If the users inputs, say, 1, i.e. "True", we can change that to, say, 76 - that's what the transformer does.
+
+A transformer argument can either be an integer, a float, a function object, or a string.
+
+**In case of a string**, the argument is taken literally. An argument of `"my_mod:my_structure"` will be just that. However, when the string is `"input"`, the value will be the original user input, i.e. what you typed in the GUI.
+
+### Functions
+#### `if_else`
+Compares `argument` and `argument1` together.
+
+Uses the key `if` to decide how to compare. Value can be either `==` (full equality) or `>` (more than).
+
+If the result is true, outputs value in key `true`. If false, outputs value in key `false`.
+
+
+#### `int`
+Rounds and converts `argument` into an integer.
+
+#### `add`
+Adds `argument` and `argument1` together.
+
+#### `multiply`
+Multiplies `argument` by `argument1`.
+
+#### `square`
+Returns the `argument` squared.
+
+#### `square_root`
+Returns the square root of `argument`.
+
+### Examples
+This transformer looks at whether the user input is equal to 2 when rounded, then outputs a string depending on the result.
+```
+"transformer": {
+    "function": "if_else",
+    "if": "==",
+    "argument": {
+        "function": "int",
+        "argument": "input"
+    },
+    "argument1": 2,
+    "true": "it is two!!!!!!!!!!!",
+    "false": "it is not two :("
+},
+```
+
+
 ## Describing an accessor
 An accessor describes how to change a value in a particular file. A method may have multiple accessors if it needs to change multiple different values in either one file or many.
 
@@ -12,9 +60,15 @@ Describes the way the value should be modified by the input.
 Can be `multiply`, `add`, `subtract` or `set`. Anything else will overwrite the value with the input.
 
 * `multiply` will multiply the original value by the input.
+* `divide` will divide the original value by the input.
 * `add` will add the input to the original value.
 * `subtract` will subtract the input from the original value.
 * `set` will overwrite the value with the input.
+* `multiply_int` - multiply the original value by the input, then convert to an integer.
+* `divide_int` - do a full division, then convert to an integer.
+* `add_int` - add, then convert to an integer.
+* `subtract_int` - subtract, then convert to an integer.
+* `remove` - remove a value from a list.
 
 ### `file_path`
 Either a **single string** or a **list of strings** describing the file path(s).
