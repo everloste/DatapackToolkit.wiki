@@ -71,16 +71,19 @@ Can be `multiply`, `add`, `subtract` or `set`. Anything else will overwrite the 
 * `add_int` - add, then convert to an integer.
 * `subtract_int` - subtract, then convert to an integer.
 * `remove` - remove a value from a list.
+* `pop` - remove an index from a list.
 
 ### `file_path`
 Either a **single string** or a **list of strings** describing the file path(s).
 
 **All** files whose paths **end** in the described `file_path` will match and be edited.
 
+For an exact match, add `./` to the beginning of the path string.
+
 For example, `data/foo/bar/my_file.json` is acceptable as a file path.
 It will match files whose paths look like this: `data/foo/bar/my_file.json` AND this: `overlay/data/foo/bar/my_file.json`.
 
-If `overlay/data/foo/bar/my_file.json` is used as a file path, only this one file will match.
+If `./overlay/data/foo/bar/my_file.json` is used as a file path, only this one file will match.
 
 `my_file.json` is also acceptable, but it will match every file named this way, which is potentially risky.
 
