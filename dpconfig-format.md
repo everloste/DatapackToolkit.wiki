@@ -1,6 +1,4 @@
-_The information here is up to date as of format version 1._
-
-_dpconfig_ is a format that allows you to define a config screen for your data pack. That screen can then be viewed in Datapack Toolkit, and be used to modify the data pack in a plethora of ways.
+_dpconfig_ is a format that allows you to define a config screen for your data pack. That screen can then be viewed in Datapack Toolkit, and be used to modify the data pack in a plethora of ways! :3
 
 ***
 
