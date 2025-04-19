@@ -1,5 +1,7 @@
-A dpconfig method describes what value to modify and where to find it.
-It takes input from a dpconfig widget, and then uses that to change a value somewhere in the datapack.
+A _method_ describes what value in the data pack to modify, how, and where to find it.
+It takes input from a dpconfig widget, and then uses that to change a value somewhere in the data pack.
+
+A method is an object made up of a transformer and accessors.
 
 ## Describing a transformer
 A transformer transforms the input into a different value. If the users inputs, say, 1, i.e. "True", we can change that to, say, 76 - that's what the transformer does.
