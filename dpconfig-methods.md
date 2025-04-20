@@ -58,6 +58,9 @@ An _accessor_ describes how to change a value in a **particular file** - it acce
 
 An accessor is described by the following settings:
 
+### `transformer`
+A value transformer. Not required - if present in an accessor, overwrites the method-wide transformer for this accessor.
+
 ### `method`
 Describes the way the value should be modified by the input.
 
