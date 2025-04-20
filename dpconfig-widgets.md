@@ -56,7 +56,7 @@ An example:
             "step": 0.05,
             "suffix": "x"
         },
-        "method": "continent_scale"
+        "method": "my_method"
     },
 ```
 
