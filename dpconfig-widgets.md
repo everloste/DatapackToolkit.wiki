@@ -55,7 +55,7 @@ A slider that allows the user to select a number from a range. Outputs either an
 * `text` string: The option description. **Required.**
 * `method` string: The method to insert the input into. **Required.**
 * `value` object: Describes the value to accept as input. **Required.**
-  * `type` string: Either `int`, `percent`. `percent` converts into a float on export. **Required.**
+  * `type` string: Either `int` or `percent`. `percent` converts into a float on export. **Required.**
   * `default` int: The default value.
   * `range` list: The range of acceptable values. A list of two options, the minimum and maximum, in that order. Both are inclusive.
 
