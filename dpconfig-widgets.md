@@ -1,7 +1,11 @@
+Widgets define the graphical user interface for the config.
+
+Each widget is an object and requires the `type` key describing the widget type.
+
 All text can be formatted in HTML. To know more about what's acceptable and not, see [Qt's documentation page.](https://doc.qt.io/qt-6/richtext-html-subset.html)
 
 ## Type: `title` or `heading`
-A title or heading... :O
+A title or heading... woah.
 * `text` string: The heading text. **Required.**
 
 ⚠ Titles and headings have different sizes! Title is the largest one, heading is smaller.
