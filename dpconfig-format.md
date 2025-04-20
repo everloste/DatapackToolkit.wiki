@@ -1,5 +1,7 @@
 _dpconfig_ is a format that allows you to define a config screen for your data pack. That screen can then be viewed in Datapack Toolkit, and be used to modify the data pack in a plethora of ways! :3
 
+If you're just starting out, a good, up-to-date example of a config file will always be [here, on Geophilic's repo](https://github.com/everloste/Geophilic/blob/latest/dpconfig.json), so check that out.
+
 ***
 
 The config is defined in the `dpconfig.json` file in the root of your data pack.
