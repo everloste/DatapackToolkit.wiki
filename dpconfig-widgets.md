@@ -22,10 +22,10 @@ Shows text. Wow! Any links in the text can be clicked.
 ## Type: `image`
 Renders a cool picture.
 
-* `file` string: Local path (in the archive) to the image. **Required.**
+* `file` (required) - path to the image file (in the archive)
   * for example `assets/my_pack_logo.png` or `pack.png`
-* `width` int: Scale the image to this width, in pixels.
-* `height` int: Scale the image to this height, in pixels.
+* `width` - scale the image to this width, in pixels (integer)
+* `height` - scale the image to this height, in pixels (integer)
 
 
 ## Type: `number` or `value`
@@ -36,7 +36,7 @@ The quintessential config option. Allows the user to modify a number. In the int
 * `value` (required) - describes the value to accept as input (object)
   * `type` (required) - either `"int"`, `"percent"` or `"float"`. `"percent"` converts into a float on export, but is otherwise treated as an integer
   * `range` - a list describing the range of acceptable values, the minimum and maximum, in that order, both **inclusive**
-  * `default` - the default value, default is the range minimum
+  * `default` - the default value, default is the range minimum (integer/float)
   * `step` - the step interval, the default depends on value type (integer/float)
   * `suffix` - the suffix to add at the end of the number, purely visual; percentages use %, but this can be overwritten (string)
   * `decimals` - float only, the number of decimals to show (integer)
@@ -69,7 +69,7 @@ A slider that allows the user to select a number from a range. Outputs either an
 * `value` (required) - describes the value to accept as input (object)
   * `type` (required) - either `"int"` or `"percent"`. `"percent"` converts into a float on export, but is otherwise treated as an integer
   * `range` - a list describing the range of acceptable values, the minimum and maximum, in that order, both **inclusive**
-  * `default` - the default value, default is the range minimum
+  * `default` - the default value, default is the range minimum (integer)
   * `step` - the step interval, default is 1 (integer)
 
 
