@@ -30,4 +30,4 @@ Slots are variables. They can be accessed inside method transformers with the pr
 
 You can define their default values inside an object at the same level as widgets and methods. Using them is not necessary, it's just a neat feature.
 
-They can also be described on the fly by widgets, but I **highly** discourage you from doing so.
+They can also be created on the fly by widgets, but I **highly** discourage you from doing so.
