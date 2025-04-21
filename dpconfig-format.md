@@ -26,7 +26,7 @@ Widgets define the graphical user interface for the config.
 Methods describe what values in the data pack to modify, how, and where to find them. They take input from a widget, and then use that to change a value somewhere in the data pack.
 
 ### Slots
-Slots are variables. They can be accessed inside method transformers with the prefix `$` like this: `"$slot_name"`.
+Slots are variables. They can be written to by widgets, and accessed inside method transformers with the prefix `$` like this: `"$slot_name"`.
 
 You can define their default values inside an object at the same level as widgets and methods. Using them is not necessary, it's just a neat feature.
 
