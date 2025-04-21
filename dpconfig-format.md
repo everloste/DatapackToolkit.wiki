@@ -18,3 +18,16 @@ As of version 1, the following data is necessary inside the `meta` object:
 
 - `ver` - the format version. Currently `1`.
 - `tab` - the name of the config tab in Datapack Toolkit. Should be the name of your pack.
+
+### Widgets
+Widgets define the graphical user interface for the config.
+
+### Methods
+Methods describe what values in the data pack to modify, how, and where to find them. They take input from a widget, and then use that to change a value somewhere in the data pack.
+
+### Slots
+Slots are variables. They can be accessed inside method transformers with the prefix `$` like this: `"$slot_name"`.
+
+You can define their default values inside an object at the same level as widgets and methods. Using them is not necessary, it's just a neat feature.
+
+They can also be described on the fly by widgets, but I **highly** discourage you from doing so.
