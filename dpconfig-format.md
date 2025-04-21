@@ -11,6 +11,7 @@ Inside the file is the `config` object containing the following things:
 - `meta` - an object containing some metadata.
 - `widgets` - an ordered list/array of [_widget_ objects](https://github.com/everloste/DatapackToolkit/wiki/dpconfig-widgets).
 - `methods` - an object containing [_method_ objects](https://github.com/everloste/DatapackToolkit/wiki/dpconfig-methods), keys being their names.
+- `slots` - an optional object describing variables and their default values.
 
 ### Metadata
 As of version 1, the following data is necessary inside the `meta` object:
