@@ -32,7 +32,6 @@ Renders a cool picture.
 The quintessential config option. Allows the user to modify a number. In the interface this is done using a [spinbox](https://doc.qt.io/qt-6/qspinbox.html).
 
 * `text` (required) - the option description (string)
-* `method` (required) - the method to insert the input into (string)
 * `value` (required) - describes the value to accept as input (object)
   * `type` (required) - either `"int"`, `"percent"` or `"float"`. `"percent"` converts into a float on export, but is otherwise treated as an integer
   * `range` - a list describing the range of acceptable values, the minimum and maximum, in that order, both **inclusive**
@@ -40,6 +39,8 @@ The quintessential config option. Allows the user to modify a number. In the int
   * `step` - the step interval, the default depends on value type (integer/float)
   * `suffix` - the suffix to add at the end of the number, purely visual; percentages use %, but this can be overwritten (string)
   * `decimals` - float only, the number of decimals to show (integer)
+* `method` - the method to insert input into (string)
+* `slots` - the slots to write input to (either single slot's name as string or list/array of slot names, without prefix)
 
 An example:
 ```
@@ -65,19 +66,21 @@ An example:
 A slider that allows the user to select a number from a range. Outputs either an integer or a float, depending on value type.
 
 * `text` (required) - the option description (string)
-* `method` (required) - the method to insert the input into (string)
 * `value` (required) - describes the value to accept as input (object)
   * `type` (required) - either `"int"` or `"percent"`. `"percent"` converts into a float on export, but is otherwise treated as an integer
   * `range` - a list describing the range of acceptable values, the minimum and maximum, in that order, both **inclusive**
   * `default` - the default value, default is the range minimum (integer)
   * `step` - the step interval, default is 1 (integer)
+* `method` - the method to insert input into (string)
+* `slots` - the slots to write input to (either single slot's name as string or list/array of slot names, without prefix)
 
 
 ## Type: `switch`
 A button that the user can enable or disable. Only outputs `1` - if the user changed the state. If the state was unchanged, or changed back to default, there is no output from this widget.
 
 * `text` (required) - the option description (string)
-* `method` (required) - the method to insert the input into (string)
+* `method` - the method to insert input into (string)
+* `slots` - the slots to write input to (either single slot's name as string or list/array of slot names, without prefix)
 * `default` - the default state, either `"enabled"` or `"disabled"`. Default is `"enabled"` (string)
 * `enabled_text` - the text to show when the switch is enabled (string)
 * `disabled_text` - the text to show when the switch is disabled (string)
