@@ -31,3 +31,5 @@ Slots are variables. They can be written to by widgets, and accessed inside meth
 You can define their default values inside an object at the same level as widgets and methods. Using them is not necessary, it's just a neat feature.
 
 They can also be created on the fly by widgets, but I **highly** discourage you from doing so.
+
+The `"input"`, `"in"` slot names are reserved for method input and therefore you can't use them.
