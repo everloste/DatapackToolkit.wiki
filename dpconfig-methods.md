@@ -8,7 +8,11 @@ A _transformer_ transforms the input into a different, final value. If the users
 
 A transformer argument can either be an integer, a float, a string, or a function object.
 
-**In the case of a string**, the argument is taken literally. An argument of `"my_mod:my_structure"` will be just that. However, when the string is `"input"`, the value will be the original user input, i.e. what you put in the GUI.
+### Strings
+
+Use either `"$input"` or `"$in"` for method input, `"input"` works too.
+Use `"$slot_name"` to get the value of a slot, `$` being a prefix to the slot name.
+Anything else will be taken literally, i.e. `"owo"` will be `"owo"`.
 
 ### Functions
 Function objects need a `type` key describing the function name. Here's the list of supported functions and the arguments they require:
