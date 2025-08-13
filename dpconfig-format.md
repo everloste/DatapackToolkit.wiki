@@ -16,7 +16,7 @@ Inside the file is the `config` object containing the following things:
 ### Metadata
 As of version 1, the following data is necessary inside the `meta` object:
 
-- `ver` - the format version. Currently `1`.
+- `ver` - the format version. Currently `2`!!
 - `tab` - the name of the config tab in Datapack Toolkit. Should be the name of your pack.
 
 ### Widgets
