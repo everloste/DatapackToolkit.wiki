@@ -34,8 +34,8 @@ The quintessential config option. Allows the user to modify a number. In the int
 * `text` (required) - the option description (string)
 * `value` (required) - describes the value to accept as input (object)
   * `type` (required) - either `"int"`, `"percent"` or `"float"`. `"percent"` converts into a float on export, but is otherwise treated as an integer
-  * `range` - a list describing the range of acceptable values, the minimum and maximum, in that order, both **inclusive**
-  * `default` - the default value, default is the range minimum (integer/float)
+  * `range` (required) - a list describing the range of acceptable values, the minimum and maximum, in that order, both **inclusive**
+  * `default` (required) - the default value, default is the range minimum (integer/float)
   * `step` - the step interval, the default depends on value type (integer/float)
   * `suffix` - the suffix to add at the end of the number, purely visual; percentages use %, but this can be overwritten (string)
   * `decimals` - float only, the number of decimals to show (integer)
@@ -68,8 +68,8 @@ A slider that allows the user to select a number from a range. Outputs either an
 * `text` (required) - the option description (string)
 * `value` (required) - describes the value to accept as input (object)
   * `type` (required) - either `"int"` or `"percent"`. `"percent"` converts into a float on export, but is otherwise treated as an integer
-  * `range` - a list describing the range of acceptable values, the minimum and maximum, in that order, both **inclusive**
-  * `default` - the default value, default is the range minimum (integer)
+  * `range` (required) - a list describing the range of acceptable values, the minimum and maximum, in that order, both **inclusive**
+  * `default` (required) - the default value, default is the range minimum (integer)
   * `step` - the step interval, default is 1 (integer)
 * `method` - the method to insert input into (string)
 * `slots` - the slots to write input to (either single slot's name as string or list/array of slot names, without prefix)
@@ -80,7 +80,7 @@ A button that the user can enable or disable. Only outputs `1` - if the user cha
 
 * `text` (required) - the option description (string)
 * `value` (required) - describes the value to accept as input (object)
-  * `default` - the default state, either `1` or `0`
+  * `default` (required) - the default state, either `1` or `0` 
   * `enabled_text` - the text to show when the switch is enabled (string)
   * `disabled_text` - the text to show when the switch is disabled (string)
 * `method` - the method to insert input into (string)
