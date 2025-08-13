@@ -79,8 +79,9 @@ A slider that allows the user to select a number from a range. Outputs either an
 A button that the user can enable or disable. Only outputs `1` - if the user changed the state. If the state was unchanged, or changed back to default, there is no output from this widget.
 
 * `text` (required) - the option description (string)
+* `value` (required) - describes the value to accept as input (object)
+  * `default` - the default state, either `1` or `0`. Default is `0` (string)
+  * `enabled_text` - the text to show when the switch is enabled (string)
+  * `disabled_text` - the text to show when the switch is disabled (string)
 * `method` - the method to insert input into (string)
 * `slots` - the slots to write input to (either single slot's name as string or list/array of slot names, without prefix)
-* `default` - the default state, either `"enabled"` or `"disabled"`. Default is `"enabled"` (string)
-* `enabled_text` - the text to show when the switch is enabled (string)
-* `disabled_text` - the text to show when the switch is disabled (string)
