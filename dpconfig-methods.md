@@ -10,7 +10,7 @@ A transformer argument can either be an integer, a float, a string, or a functio
 
 ### Strings
 
-Use either `"$input"` or `"$in"` for method input, `"input"` works too.
+Use either `"$input"` or `"$in"` for method input.
 Use `"$slot_name"` to get the value of a slot, `$` being a prefix to the slot name.
 Anything else will be taken literally, i.e. `"owo"` will be `"owo"`.
 
