@@ -2,8 +2,6 @@ Widgets define the graphical user interface for the config.
 
 Each widget is an object and requires the `type` key describing the widget type.
 
-All text can be formatted in HTML. To know more about what's acceptable and not, see [Qt's documentation page.](https://doc.qt.io/qt-6/richtext-html-subset.html)
-
 # Info widgets
 
 ### Type: `title` or `heading`
