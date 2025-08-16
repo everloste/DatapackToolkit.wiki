@@ -68,7 +68,7 @@ A value transformer. Not required - if present in an accessor, overwrites the me
 ### `method`
 Describes the way the value should be modified by the input.
 
-Can be one of the following things:
+Must be one of the following things:
 
 * `multiply` multiplies the original value by the input
 * `divide` divides the original value by the input
@@ -79,12 +79,10 @@ Can be one of the following things:
 * `divide_int` - does a full division, then converts to an integer
 * `add_int` - adds, then converts to an integer
 * `subtract_int` - subtracts, then converts to an integer
-* `remove` - removes a value from a list/array
-* `pop` - removes an index from a list/array
+* `remove` - removes a value from an array
+* `pop` - removes an index from an array
 
-⚠ `0` is the index of the first member of a list/array, not `1`. You can also use `-1` for the last member.
-
-Anything else will overwrite the value with the input.
+⚠ `0` is the index of the first member of a list/array, not `1`.
 
 ### `file_path`
 Either a **single string** or a **list of strings** describing the file path(s).
@@ -109,7 +107,7 @@ For the sky color in a biome file it would look like this: `effects/sky_color`
 
 If there's a list/array in the way, use an integer describing the index of the element. In a placed feature file it might look like this: `placement/3/max_water_depth`.
 
-⚠ `0` is the index of the first member of a list/array, not `1`. You can also use `-1` for the last member.
+⚠ `0` is the index of the first member of a list/array, not `1`.
 
 ## Full method examples
 Here is an example method:
