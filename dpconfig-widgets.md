@@ -54,6 +54,4 @@ A slider that allows the user to select a number from a range. Outputs either an
 A button that the user can enable or disable. Only outputs `true` or `false`, but only if the user changed the state. If the state was unchanged, or changed back to default, there is no output from this widget.
 
 * `value` ***[required]*** - describes the value to accept as input {object}
-  * `default` ***[required]*** - the default state, either `1` or `0` 
-  * `enabled_text` - the text to show when the switch is enabled (string)
-  * `disabled_text` - the text to show when the switch is disabled (string)
+  * `default` ***[required]*** - the default state, either `1` or `0`
